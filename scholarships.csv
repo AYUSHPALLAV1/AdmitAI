@@ -1,0 +1,21 @@
+scholarship_id,name,country,domain,provider,type,min_cgpa_10,min_gre,min_percentage,value_inr_yr,value_usd_yr,value_usd_mo,coverage,deadline_typical,eligibility_nationality,data_source
+1,GATE Scholarship (MHRD),India,Engineering/Science,Ministry of Education,Merit,8.5,,65,148800,,,Stipend per month (₹12400/mo),Annual application,Indian,gate.iitb.ac.in
+2,Prime Minister Research Fellowship,India,Engineering/Science/Humanities,Ministry of Education,Merit-Research,9.0,,75,960000,,,₹70K-80K/mo + contingency,Annual (Dec-Jan),Indian (IIT/IISc/NIT grad),pmrf.in
+3,KVPY Fellowship,India,Science,DST India,Merit,9.0,,80,72000,,,₹5000-7000/mo (varies by stage),Annual (Jul-Aug),Indian (under 21),kvpy.iisc.ernet.in
+4,Fulbright-Nehru Fellowship,USA,All fields,USIEF / US Dept of State,Merit,8.5,310,65,,45000,3750,Full tuition + stipend + airfare,Feb 15 annually,Indian Citizen,usief.org.in
+5,DAAD Scholarship,Germany,All fields,German Academic Exchange,Merit,8.0,,65,,10800,900,€850-1200/mo + travel,Varies by program,International,daad.de
+6,Chevening Scholarship,UK,All fields,UK FCDO,Merit+Leadership,8.0,,65,,18000,1500,Full tuition + £1173/mo + flights,Nov 2 annually,Indian Citizen,chevening.org
+7,Commonwealth Scholarship,UK,All fields,Commonwealth Scholarship Commission,Merit,8.5,,70,,20000,1666,Full tuition + stipend + flights,Dec annually,Commonwealth Citizen,cscuk.fcdo.gov.uk
+8,Australia Awards,Australia,All fields,DFAT Australia,Merit+Development,8.0,,65,,25000,2083,Full tuition + AUD 26K/yr living,Apr-May annually,Selected countries,dfat.gov.au
+9,Erasmus+ Scholarship,Europe (30+ countries),All fields,European Commission,Exchange,7.5,,60,,4200,350,€300-800/mo depending on country,Annual (Jan-Mar),EU + partner countries,erasmus.ec.europa.eu
+10,MEXT Scholarship Japan,Japan,All fields,Japanese MEXT,Merit,8.0,,65,,12000,1000,Tuition + ¥143000/mo,Dec annually,International,mext.go.jp
+11,Singapore International Graduate Award,Singapore,Science/Engineering,A*STAR Singapore,Research,9.0,315,75,,24000,2000,Full tuition + SGD 2000/mo,March / September,International,a-star.edu.sg
+12,Gates Cambridge Scholarship,UK,All fields,Gates Foundation,Merit,9.0,320,80,,30000,2500,Full Oxford/Cambridge cost + £17500/yr,Oct annually,Non-UK citizens,gatescambridge.org
+13,Rhodes Scholarship,UK,All fields,Rhodes Trust,Merit+Leadership,9.0,,80,,30000,2500,Full Oxford cost + £18180/yr,Oct annually,Citizens of select countries,rhodeshouse.ox.ac.uk
+14,Inlaks Scholarship,UK/USA/Europe,All fields,Inlaks Shivdasani Foundation,Merit,9.0,320,80,,100000,8333,Up to $100K total,Feb annually,Indian Citizen,inlaksfoundation.org
+15,Tata Scholarship Cornell,USA,All fields,Tata Education & Development Trust,Need-based,8.5,315,75,,65000,5416,Full Cornell undergrad need,Nov annually,Indian Citizen (Cornell UG),cornell.edu
+16,Aga Khan Foundation Scholarship,UK/USA/Canada,Development fields,Aga Khan Foundation,Need+Merit,8.0,,65,,20000,1666,50% grant + 50% loan,March annually,Citizens of select countries,akdn.org
+17,NSF Graduate Research Fellowship,USA,STEM,National Science Foundation,Merit,9.0,320,80,,36000,3000,$34000/yr stipend + $12000 edu,Oct annually,US Citizens / PR only,nsf.gov
+18,Rotary Foundation Scholarship,Global,All fields,Rotary International,Service+Merit,8.0,,65,,30000,2500,Varies,Local Rotary deadline,International,rotary.org
+19,JN Tata Endowment,Global (post-UG),All fields,JN Tata Endowment,Loan scholarship,8.5,,70,200000,,,₹10L-20L loan at low interest,March annually,Indian Citizen (UG from India),jntataendowment.org
+20,Homi Bhabha Fellowship,India,Science/Culture,Homi Bhabha Fellowships Council,Research,9.0,,75,600000,,,₹50000/mo for 1-2 yrs,Annual (Aug),Indian Citizen,hbf-india.org

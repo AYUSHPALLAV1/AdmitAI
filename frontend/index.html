@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdmitAI - Empowering Your Academic Success</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="predict.html">Predict</a></li>
+            <li><a href="colleges.html">Colleges</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="scholarships.html">Scholarships</a></li>
+        </ul>
+        <a href="predict.html" class="nav-cta">Get Started</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-right">
+            <div class="hero-tagline">
+                <div class="icon"></div>
+                Elevate Your Future With Us
+            </div>
+            <h1>Empowering Your Success with Digital Expertise</h1>
+            <p>Predict your admission chances with 92% accuracy using our advanced ML models and AI-driven insights.</p>
+            <div class="hero-actions">
+                <a href="predict.html" class="btn-primary">
+                    Explore More
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="colleges.html" class="btn-link">View All Services</a>
+            </div>
+        </div>
+        <div class="hero-images" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="Students" class="hero-img hero-img-long">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800" alt="University" class="hero-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800" alt="Group" class="hero-img">
+        </div>
+    </header>
+
+    <section class="stats" data-aos="fade-up">
+        <div class="stat-item">
+            <h2 id="totalPredictions">3k+</h2>
+            <p>Successful Predictions</p>
+        </div>
+        <div class="stat-item">
+            <h2 id="totalColleges">1k+</h2>
+            <p>Expert Team</p>
+        </div>
+        <div class="stat-item">
+            <h2>350+</h2>
+            <p>Happy Students</p>
+        </div>
+        <div class="stat-item">
+            <h2>16+</h2>
+            <p>Years of Experience</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-images" data-aos="fade-right">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800" alt="About" class="hero-img" style="height: 400px;">
+        </div>
+        <div class="about-content" data-aos="fade-left">
+            <div class="hero-tagline">
+                <div class="icon"></div>
+                About Us
+            </div>
+            <h2>Empowering Your Success with Digital Expertise</h2>
+            <p>We combine cutting-edge machine learning with real-world admission data to give you the most accurate predictions for your academic journey.</p>
+            
+            <div class="progress-group">
+                <div class="progress-item">
+                    <div class="progress-info">
+                        <span>Prediction Accuracy</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%;"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-info">
+                        <span>Data Coverage</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="progress-info">
+                        <span>Student Satisfaction</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-content">
+            <span class="ticker-item"><span class="ticker-icon">★</span> Admission Prediction</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> College Search</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> Profile Comparison</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> Scholarship Finder</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> AI Insights</span>
+            <!-- Duplicate for seamless scroll -->
+            <span class="ticker-item"><span class="ticker-icon">★</span> Admission Prediction</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> College Search</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> Profile Comparison</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> Scholarship Finder</span>
+            <span class="ticker-item"><span class="ticker-icon">★</span> AI Insights</span>
+        </div>
+    </div>
+
+    <section class="services">
+        <div class="services-header" data-aos="fade-up">
+            <div>
+                <div class="hero-tagline">
+                    <div class="icon"></div>
+                    Our Services
+                </div>
+                <h2>Boost Your Brand with Our Expertise</h2>
+            </div>
+            <a href="predict.html" class="btn-primary" style="background: white; color: var(--secondary);">View All Services</a>
+        </div>
+        <div class="service-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <h3>Smart Prediction</h3>
+                <p>Use our Random Forest and Ridge models to get instant admission probability scores.</p>
+                <a href="predict.html" class="btn-link" style="color: inherit;">Learn more →</a>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200" style="background: var(--primary); color: var(--secondary);">
+                <h3>College Database</h3>
+                <p>Access details on over 1,000+ universities worldwide with real-time AI lookups.</p>
+                <a href="colleges.html" class="btn-link" style="color: inherit;">Learn more →</a>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <h3>Scholarship Finder</h3>
+                <p>Find financial aid opportunities tailored to your profile and target country.</p>
+                <a href="scholarships.html" class="btn-link" style="color: inherit;">Learn more →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section" style="background: #fff;">
+        <div class="services-header" style="text-align: center; justify-content: center; flex-direction: column; align-items: center;" data-aos="fade-up">
+            <div class="hero-tagline">
+                <div class="icon"></div>
+                Step-by-Step
+            </div>
+            <h2 style="color: var(--secondary);">Step-by-Step to Your Growth</h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin-top: 1.5rem;">Follow our simple process to get the best insights for your academic future.</p>
+        </div>
+        
+        <div class="service-grid" style="margin-top: 4rem;">
+            <div class="service-card" style="background: white; color: var(--secondary); border: 1px solid #eee; text-align: center;" data-aos="zoom-in" data-aos-delay="100">
+                <h1 style="font-size: 4rem; opacity: 0.1; margin-bottom: -2rem;">01</h1>
+                <h3>Discover & Strategize</h3>
+                <p>Enter your profile details including GRE, TOEFL, and CGPA.</p>
+                <div style="background: var(--secondary); color: white; padding: 0.5rem; border-radius: 0 0 1rem 1rem; margin: 0 -2.5rem -2.5rem; font-weight: 700;">STEP 01</div>
+            </div>
+            <div class="service-card" style="background: white; color: var(--secondary); border: 1px solid #eee; text-align: center;" data-aos="zoom-in" data-aos-delay="200">
+                <h1 style="font-size: 4rem; opacity: 0.1; margin-bottom: -2rem;">02</h1>
+                <h3>Execute & Optimize</h3>
+                <p>Run our ML models to see your chances and get AI tips.</p>
+                <div style="background: var(--secondary); color: white; padding: 0.5rem; border-radius: 0 0 1rem 1rem; margin: 0 -2.5rem -2.5rem; font-weight: 700;">STEP 02</div>
+            </div>
+            <div class="service-card" style="background: white; color: var(--secondary); border: 1px solid #eee; text-align: center;" data-aos="zoom-in" data-aos-delay="300">
+                <h1 style="font-size: 4rem; opacity: 0.1; margin-bottom: -2rem;">03</h1>
+                <h3>Analyze & Grow</h3>
+                <p>Compare profiles and find the best fit universities.</p>
+                <div style="background: var(--secondary); color: white; padding: 0.5rem; border-radius: 0 0 1rem 1rem; margin: 0 -2.5rem -2.5rem; font-weight: 700;">STEP 03</div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 5rem 10%; background: var(--secondary); color: white; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <div class="logo" style="color: white; justify-content: center; margin-bottom: 2rem;">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <p style="opacity: 0.6;">© 2026 AdmitAI. Empowering students worldwide.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchStats();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+college_id,name,country,state_region,type,domain,qs_rank_2025,nirf_rank_2024,acceptance_rate_pct,min_gre,min_toefl,min_ielts,min_cgpa_10scale,min_cgpa_4scale,min_percentage,entrance_exam,tuition_fee_inr_yr,tuition_fee_usd_yr,hostel_fee_inr_yr,living_cost_usd_mo,website,category
+1,MIT,USA,Massachusetts,Private,Engineering,1,,4,325,100,7.5,9.0,3.8,,GRE,,,,,mit.edu,Top-Tier
+2,Stanford University,USA,California,Private,Engineering,5,,4,320,100,7.5,8.8,3.75,,GRE,,,,,stanford.edu,Top-Tier
+3,Imperial College London,UK,London,Public,Engineering,2,,14,315,92,6.5,8.5,3.6,,IELTS/TOEFL,,,,,imperial.ac.uk,Top-Tier
+4,University of Oxford,UK,Oxford,Public,General,3,,17,315,100,7.5,9.0,3.8,,IELTS/TOEFL,,,,,ox.ac.uk,Top-Tier
+5,Harvard University,USA,Massachusetts,Private,General,4,,4,330,100,7.5,9.2,3.9,,GRE,,,,,harvard.edu,Top-Tier
+6,University of Cambridge,UK,Cambridge,Public,General,5,,18,315,100,7.5,8.8,3.75,,IELTS/TOEFL,,,,,cam.ac.uk,Top-Tier
+7,ETH Zurich,Switzerland,Zurich,Public,Engineering,7,,35,310,100,7.0,8.5,3.6,,GRE/TOEFL,,,,,ethz.ch,Top-Tier
+8,University of California Berkeley,USA,California,Public,Engineering,12,,17,315,90,7.0,8.5,3.6,,GRE,,,,,berkeley.edu,Tier-1
+9,University of Chicago,USA,Illinois,Private,General,11,,7,320,104,7.5,9.0,3.8,,GRE,,,,,uchicago.edu,Tier-1
+10,Johns Hopkins University,USA,Maryland,Private,Medical/Engineering,24,,11,320,100,7.0,8.8,3.7,,GRE,,,,,jhu.edu,Tier-1
+11,Georgia Institute of Technology,USA,Georgia,Public,Engineering,97,,16,315,90,7.0,8.5,3.6,,GRE,,,,,gatech.edu,Tier-1
+12,University of Michigan Ann Arbor,USA,Michigan,Public,Engineering,23,,19,315,84,6.5,8.0,3.5,,GRE,,,,,umich.edu,Tier-1
+13,Carnegie Mellon University,USA,Pennsylvania,Private,Engineering/CS,52,,17,320,100,7.5,9.0,3.75,,GRE,,,,,cmu.edu,Tier-1
+14,University of Toronto,Canada,Ontario,Public,General,25,,30,315,100,7.0,8.5,3.6,,GRE optional,,,55000,1500,utoronto.ca,Tier-1
+15,University of British Columbia,Canada,British Columbia,Public,General,38,,35,310,90,7.0,8.0,3.5,,GRE optional,,,50000,1400,ubc.ca,Tier-1
+16,McGill University,Canada,Quebec,Public,General,111,,40,310,86,6.5,8.0,3.5,,GRE optional,,,45000,1200,mcgill.ca,Tier-2
+17,University of Melbourne,Australia,Victoria,Public,General,33,,30,310,79,6.5,8.0,3.5,,GRE optional,,,55000,1600,unimelb.edu.au,Tier-1
+18,Australian National University,Australia,ACT,Public,General,30,,28,310,80,6.5,8.0,3.5,,GRE optional,,,50000,1400,anu.edu.au,Tier-1
+19,TU Munich,Germany,Bavaria,Public,Engineering,37,,35,310,90,6.5,8.0,3.5,,IELTS/TOEFL,500,,800,1000,tum.de,Tier-1
+20,LMU Munich,Germany,Bavaria,Public,General,59,,40,305,85,6.5,7.5,3.4,,IELTS/TOEFL,600,,800,1000,lmu.de,Tier-1
+21,University of Edinburgh,UK,Scotland,Public,General,27,,22,310,92,7.0,8.5,3.6,,IELTS/TOEFL,,,,,ed.ac.uk,Tier-1
+22,University College London,UK,London,Public,General,9,,12,312,92,7.0,8.5,3.6,,IELTS/TOEFL,,,,,ucl.ac.uk,Top-Tier
+23,National University of Singapore,Singapore,Singapore,Public,General,8,,5,315,100,7.0,8.8,3.7,,GRE,,,,,nus.edu.sg,Tier-1
+24,Nanyang Technological University,Singapore,Singapore,Public,Engineering,15,,8,310,90,6.5,8.5,3.6,,GRE,,,,,ntu.edu.sg,Tier-1
+25,Purdue University,USA,Indiana,Public,Engineering,109,,40,305,77,6.5,7.5,3.3,,GRE,,,,,purdue.edu,Tier-2
+26,University of Illinois Urbana-Champaign,USA,Illinois,Public,Engineering,76,,35,310,79,6.5,8.0,3.4,,GRE,,,,,illinois.edu,Tier-2
+27,University of Texas Austin,USA,Texas,Public,Engineering,67,,38,310,79,6.5,8.0,3.4,,GRE,,,,,utexas.edu,Tier-2
+28,Ohio State University,USA,Ohio,Public,General,149,,50,305,79,6.5,7.5,3.3,,GRE,,,,,osu.edu,Tier-2
+29,Arizona State University,USA,Arizona,Public,General,216,,66,300,70,6.0,7.0,3.0,,GRE optional,,,,,asu.edu,Tier-3
+30,University of Florida,USA,Florida,Public,General,186,,60,305,71,6.0,7.5,3.2,,GRE optional,,,,,ufl.edu,Tier-2
+31,IIT Bombay,India,Maharashtra,Government,Engineering,,3,,,,,,9.5,75,JEE Advanced,1000000,,25000,,iitb.ac.in,IIT
+32,IIT Delhi,India,Delhi,Government,Engineering,,2,,,,,,9.3,75,JEE Advanced,1343000,,30000,,iitd.ac.in,IIT
+33,IIT Madras,India,Tamil Nadu,Government,Engineering,,1,,,,,,9.5,75,JEE Advanced,1092000,,28000,,iitm.ac.in,IIT
+34,IIT Kanpur,India,Uttar Pradesh,Government,Engineering,,4,,,,,,9.0,75,JEE Advanced,900000,,25000,,iitk.ac.in,IIT
+35,IIT Kharagpur,India,West Bengal,Government,Engineering,,5,,,,,,9.0,75,JEE Advanced,870000,,22000,,iitkgp.ac.in,IIT
+36,IIT Roorkee,India,Uttarakhand,Government,Engineering,,6,,,,,,9.0,75,JEE Advanced,880000,,24000,,iitr.ac.in,IIT
+37,IIT Hyderabad,India,Telangana,Government,Engineering,,8,,,,,,8.8,72,JEE Advanced,850000,,22000,,iith.ac.in,IIT
+38,IIT Guwahati,India,Assam,Government,Engineering,,7,,,,,,8.8,72,JEE Advanced,840000,,20000,,iitg.ac.in,IIT
+39,NIT Trichy,India,Tamil Nadu,Government,Engineering,,9,,,,,,8.5,70,JEE Main,500000,,20000,,nitt.edu,NIT
+40,NIT Warangal,India,Telangana,Government,Engineering,,10,,,,,,8.5,70,JEE Main,500000,,20000,,nitw.ac.in,NIT
+41,NIT Surathkal,India,Karnataka,Government,Engineering,,11,,,,,,8.5,70,JEE Main,500000,,18000,,nitk.ac.in,NIT
+42,NIT Calicut,India,Kerala,Government,Engineering,,14,,,,,,8.5,70,JEE Main,500000,,18000,,nitc.ac.in,NIT
+43,BITS Pilani,India,Rajasthan,Private,Engineering,,16,,,,,,8.0,65,BITSAT,550000,,35000,,bits-pilani.ac.in,Private-Tech
+44,VIT Vellore,India,Tamil Nadu,Private,Engineering,,19,,,,,,7.5,60,VITEEE,180000,,90000,,vit.ac.in,Private-Tech
+45,SRM Institute,India,Tamil Nadu,Private,Engineering,,25,,,,,,7.0,60,SRMJEEE,180000,,85000,,srmist.edu.in,Private-Tech
+46,Manipal University,India,Karnataka,Private,Engineering,,22,,,,,,7.0,60,MET,200000,,80000,,manipal.edu,Private-Tech
+47,IIM Ahmedabad,India,Gujarat,Government,Management,,1,,,,,,9.0,50,CAT 99 percentile,2500000,,60000,,iima.ac.in,IIM
+48,IIM Bangalore,India,Karnataka,Government,Management,,2,,,,,,9.0,50,CAT 98 percentile,2400000,,55000,,iimb.ac.in,IIM
+49,IIM Calcutta,India,West Bengal,Government,Management,,3,,,,,,9.0,50,CAT 98 percentile,2500000,,50000,,iimcal.ac.in,IIM
+50,IIM Lucknow,India,Uttar Pradesh,Government,Management,,4,,,,,,8.5,50,CAT 95 percentile,2000000,,45000,,iiml.ac.in,IIM
+51,IIM Kozhikode,India,Kerala,Government,Management,,5,,,,,,8.5,50,CAT 95 percentile,2000000,,45000,,iimk.ac.in,IIM
+52,ISB Hyderabad,India,Telangana,Private,Management,,,,,,,,8.0,50,GMAT 700+,4500000,,100000,,isb.edu,Private-B-School
+53,AIIMS Delhi,India,Delhi,Government,Medical,,1,,,,,,9.5,85,NEET 720 score,5000,,10000,,aiims.edu,AIIMS
+54,AIIMS Bombay,India,Maharashtra,Government,Medical,,3,,,,,,9.0,80,NEET 600+,5000,,10000,,aiimsjodhpur.edu.in,AIIMS
+55,JIPMER Puducherry,India,Puducherry,Government,Medical,,5,,,,,,9.0,80,NEET 580+,5000,,8000,,jipmer.edu.in,Medical-Govt
+56,Kasturba Medical College,India,Karnataka,Private,Medical,,,,,,,,7.5,60,NEET 450+,8000000,,50000,,manipal.edu/kmc,Medical-Private
+57,Christian Medical College Vellore,India,Tamil Nadu,Private,Medical,,4,,,,,,9.0,75,NEET 550+,25000,,15000,,cmcvellore.ac.in,Medical-Mission
+58,IISc Bangalore,India,Karnataka,Government,Science/Research,,1,,,,,,9.5,75,KVPY/GATE/JAM,20000,,15000,,iisc.ac.in,Research
+59,IISER Pune,India,Maharashtra,Government,Science/Research,,,,,,,,8.5,70,KVPY/IAT,10000,,12000,,iiserpune.ac.in,Research
+60,IISER Kolkata,India,West Bengal,Government,Science/Research,,,,,,,,8.5,70,KVPY/IAT,10000,,10000,,iiserkol.ac.in,Research
+61,NLU Delhi (NLU),India,Delhi,Government,Law,,1,,,,,,9.0,75,CLAT rank top 50,50000,,30000,,nludelhi.ac.in,Law
+62,NALSAR Hyderabad,India,Telangana,Government,Law,,2,,,,,,8.5,70,CLAT rank top 100,45000,,25000,,nalsar.ac.in,Law
+63,NLSIU Bangalore,India,Karnataka,Government,Law,,3,,,,,,9.0,75,CLAT rank top 100,60000,,30000,,nls.ac.in,Law
+64,Symbiosis Law School,India,Maharashtra,Private,Law,,,,,,,,8.0,65,SET,200000,,50000,,symlaw.ac.in,Law-Private
+65,School of Planning and Architecture Delhi,India,Delhi,Government,Architecture,,1,,,,,,9.0,75,NATA/JEE Paper 2,30000,,20000,,spa.ac.in,Architecture
+66,CEPT University,India,Gujarat,Private,Architecture,,3,,,,,,8.0,65,NATA 100+,120000,,40000,,cept.ac.in,Architecture-Private
+67,University of Waterloo,Canada,Ontario,Public,Engineering,149,,55,310,86,6.5,8.0,3.5,,GRE optional,,,48000,1300,uwaterloo.ca,Tier-2
+68,Queen Mary University of London,UK,London,Public,General,127,,45,308,90,6.5,8.0,3.4,,IELTS/TOEFL,,,,,qmul.ac.uk,Tier-2
+69,University of Sydney,Australia,NSW,Public,General,18,,25,308,79,6.5,8.0,3.5,,GRE optional,,,58000,1600,sydney.edu.au,Tier-1
+70,RWTH Aachen,Germany,NRW,Public,Engineering,106,,50,305,85,6.5,7.5,3.3,,IELTS/TOEFL,600,,900,1000,rwth-aachen.de,Tier-2

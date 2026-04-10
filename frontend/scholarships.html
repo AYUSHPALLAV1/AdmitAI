@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdmitAI - Scholarships</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="predict.html">Predict</a></li>
+            <li><a href="colleges.html">Colleges</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="scholarships.html" class="active">Scholarships</a></li>
+        </ul>
+        <a href="predict.html" class="nav-cta">Get Started</a>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 2rem;">
+        <div class="hero-content" data-aos="fade-right">
+            <div class="hero-tagline">
+                <div class="icon"></div>
+                Financial Aid
+            </div>
+            <h1>Scholarship Finder</h1>
+            <p>Find and apply for financial aid opportunities tailored to your academic profile and target study destination.</p>
+        </div>
+        <div class="hero-images" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&q=80&w=800" alt="Finance" class="hero-img" style="height: 400px; grid-column: span 2;">
+        </div>
+    </header>
+
+    <section class="form-section" style="background: #fff;">
+        <div id="scholarshipList" class="service-grid">
+            <!-- Scholarship cards will be rendered here -->
+        </div>
+    </section>
+
+    <footer style="padding: 5rem 10%; background: var(--secondary); color: white; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <div class="logo" style="color: white; justify-content: center; margin-bottom: 2rem;">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <p style="opacity: 0.6;">© 2026 AdmitAI. Empowering students worldwide.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        async function fetchScholarships() {
+            const list = document.getElementById('scholarshipList');
+            const scholarships = [
+                { name: 'Fulbright Scholarship', country: 'USA', value: '$40,000', deadline: 'Oct 2026' },
+                { name: 'Commonwealth Scholarship', country: 'UK', value: 'Full Tuition', deadline: 'Dec 2026' },
+                { name: 'Erasmus Mundus Joint Masters', country: 'Europe', value: '€25,000', deadline: 'Feb 2027' },
+                { name: 'DAAD Scholarship', country: 'Germany', value: 'Monthly Stipend', deadline: 'Aug 2026' },
+                { name: 'Chevening Scholarship', country: 'UK', value: 'Full Funding', deadline: 'Nov 2026' },
+                { name: 'MEXT Scholarship', country: 'Japan', value: 'Full Tuition + Stipend', deadline: 'May 2026' }
+            ];
+            
+            list.innerHTML = scholarships.map((s, i) => `
+                <div class="service-card" style="background: white; color: var(--secondary); border: 1px solid #eee;" data-aos="fade-up" data-aos-delay="${i * 100}">
+                    <h3>${s.name}</h3>
+                    <div style="font-size: 0.9rem; opacity: 0.7; margin-bottom: 1.5rem;">
+                        <p><strong>Country:</strong> ${s.country}</p>
+                        <p><strong>Value:</strong> ${s.value}</p>
+                        <p><strong>Deadline:</strong> ${s.deadline}</p>
+                    </div>
+                    <button class="btn-primary" style="width: 100%; justify-content: center;">Apply Now</button>
+                </div>
+            `).join('');
+        }
+        
+        document.addEventListener('DOMContentLoaded', fetchScholarships);
+    </script>
+</body>
+</html>

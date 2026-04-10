@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdmitAI - Prediction History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="predict.html">Predict</a></li>
+            <li><a href="colleges.html">Colleges</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="scholarships.html">Scholarships</a></li>
+        </ul>
+        <a href="predict.html" class="nav-cta">Get Started</a>
+    </nav>
+
+    <header class="hero" style="padding-bottom: 2rem;">
+        <div class="hero-content" data-aos="fade-right">
+            <div class="hero-tagline">
+                <div class="icon"></div>
+                Past Insights
+            </div>
+            <h1>Prediction History</h1>
+            <p>Review your past admission probability predictions and track your progress over time.</p>
+        </div>
+        <div class="hero-images" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1454165833762-0165c0696324?auto=format&fit=crop&q=80&w=800" alt="History" class="hero-img" style="height: 400px; grid-column: span 2;">
+        </div>
+    </header>
+
+    <section class="form-section" style="background: #fff;">
+        <div class="form-container" style="padding: 2rem; overflow-x: auto;" data-aos="fade-up">
+            <table style="width: 100%; border-collapse: collapse; min-width: 800px;">
+                <thead>
+                    <tr style="text-align: left; border-bottom: 2px solid var(--secondary);">
+                        <th style="padding: 1.5rem; color: var(--secondary);">Date</th>
+                        <th style="padding: 1.5rem; color: var(--secondary);">College</th>
+                        <th style="padding: 1.5rem; color: var(--secondary);">Domain</th>
+                        <th style="padding: 1.5rem; color: var(--secondary);">Country</th>
+                        <th style="padding: 1.5rem; color: var(--secondary);">Chance</th>
+                        <th style="padding: 1.5rem; color: var(--secondary);">Verdict</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTableBody">
+                    <!-- History rows will be rendered here -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer style="padding: 5rem 10%; background: var(--secondary); color: white; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <div class="logo" style="color: white; justify-content: center; margin-bottom: 2rem;">
+            <div class="logo-icon"></div>
+            AdmitAI
+        </div>
+        <p style="opacity: 0.6;">© 2026 AdmitAI. Empowering students worldwide.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        async function renderHistoryTable() {
+            const res = await fetch(`${API}/history?limit=50`);
+            const data = await res.json();
+            
+            const tbody = document.getElementById('historyTableBody');
+            tbody.innerHTML = data.map(h => `
+                <tr style="border-bottom: 1px solid #eee;">
+                    <td style="padding: 1.5rem; font-weight: 500;">${new Date(h.prediction_date).toLocaleDateString()}</td>
+                    <td style="padding: 1.5rem;">${h.college_name || 'N/A'}</td>
+                    <td style="padding: 1.5rem;">${h.domain || 'N/A'}</td>
+                    <td style="padding: 1.5rem;">${h.target_country || 'N/A'}</td>
+                    <td style="padding: 1.5rem; font-weight: 800; color: var(--secondary);">${(h.admission_chance * 100).toFixed(1)}%</td>
+                    <td style="padding: 1.5rem;">
+                        <span class="verdict-badge verdict-${h.verdict}" style="margin: 0; padding: 0.5rem 1rem; font-size: 0.8rem;">${h.verdict}</span>
+                    </td>
+                </tr>
+            `).join('');
+        }
+        
+        document.addEventListener('DOMContentLoaded', renderHistoryTable);
+    </script>
+</body>
+</html>

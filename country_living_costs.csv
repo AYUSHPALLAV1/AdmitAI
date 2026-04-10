@@ -1,0 +1,22 @@
+country_id,country,visa_type,visa_fee_usd,avg_rent_usd_mo,avg_food_usd_mo,avg_transport_usd_mo,avg_utilities_usd_mo,avg_health_insurance_usd_mo,avg_books_usd_yr,total_avg_living_usd_mo,total_avg_living_inr_mo,currency,work_permit_hrs_pw,pr_pathway,part_time_min_wage_usd_hr,data_source
+1,USA - New York,F-1 Student Visa,350,2000,500,127,150,150,800,3077,257460,USD,20,OPT then H-1B,15,upgrad.com / mastersportal.com 2025
+2,USA - California,F-1 Student Visa,350,1800,450,100,130,150,800,2780,232723,USD,20,OPT then H-1B,16,upgrad.com / mastersportal.com 2025
+3,USA - Texas / Midwest,F-1 Student Visa,350,900,350,80,100,150,700,1730,144851,USD,20,OPT then H-1B,7.25,upgrad.com / mastersportal.com 2025
+4,USA - Average,F-1 Student Visa,350,1200,400,100,120,150,700,2120,177470,USD,20,OPT then H-1B,7.25,applyindex.com 2025
+5,UK - London,Student Visa,490,1500,400,200,100,0,600,2800,295700,GBP,20,PSW 2yr then Skilled Worker,12.21,upgrad.com 2025
+6,UK - Other Cities,Student Visa,490,900,350,100,80,0,500,1930,203877,GBP,20,PSW 2yr then Skilled Worker,12.21,upgrad.com 2025
+7,Canada - Toronto,Study Permit,150,1500,400,120,100,0,600,2720,227800,CAD,20,PGWP then PR,14.25,careers360 2025
+8,Canada - Vancouver,Study Permit,150,1400,380,110,90,0,600,2580,215942,CAD,20,PGWP then PR,16.75,careers360 2025
+9,Canada - Other Cities,Study Permit,150,900,300,80,80,0,500,1860,155676,CAD,20,PGWP then PR,14.25,careers360 2025
+10,Australia - Sydney,Subclass 500,710,1600,500,200,100,0,700,3100,259672,AUD,24,Grad Visa 485,21.38,careers360 2025
+11,Australia - Melbourne,Subclass 500,710,1400,450,150,90,0,650,2840,237914,AUD,24,Grad Visa 485,21.38,careers360 2025
+12,Australia - Other Cities,Subclass 500,710,1100,380,100,80,0,600,2360,197620,AUD,24,Grad Visa 485,21.38,careers360 2025
+13,Germany - Munich,National Student Visa,100,1000,350,80,80,110,400,2020,169111,EUR,0 (up to 140 full days/yr),Blue Card / Settlement Permit,12.41,careers360 2025
+14,Germany - Other Cities,National Student Visa,100,700,300,70,70,110,350,1550,129758,EUR,0 (up to 140 full days/yr),Blue Card / Settlement Permit,12.41,careers360 2025
+15,Singapore,Student Pass,190,1200,400,100,100,200,600,2600,218000,SGD,16,Employment Pass,0,nus.edu.sg 2025
+16,Japan - Tokyo,Student Visa,30,800,400,120,80,200,500,2100,175875,JPY,28,Work Visa / HSP,0,jasso.or.jp 2025
+17,Netherlands - Amsterdam,MVV Student Visa,192,1200,380,90,100,0,500,2270,190050,EUR,16,Orientation Year Visa,13.27,careers360 2025
+18,France - Paris,Student Visa,99,900,350,80,80,0,500,1910,159900,EUR,964 hrs/yr,Talent Passport,11.65,campusfrance.org 2025
+19,Ireland - Dublin,Student Visa,300,1500,400,130,100,0,600,2730,228639,EUR,20,Grad Visa 2yr,12.70,careers360 2025
+20,India - Metro Cities,Domestic,0,15000,8000,2000,3000,0,10000,28000,28000,INR,NA,NA,NA,internal estimate
+21,India - Tier-2 Cities,Domestic,0,8000,6000,1500,2000,0,8000,17500,17500,INR,NA,NA,NA,internal estimate

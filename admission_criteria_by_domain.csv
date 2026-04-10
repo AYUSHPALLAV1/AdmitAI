@@ -1,0 +1,31 @@
+criteria_id,domain,program_level,country,entrance_exam,min_exam_score,min_cgpa_10scale,min_percentage_12,min_gre,min_toefl,min_ielts,min_gmat,work_exp_required,reservation_categories,typical_acceptance_rate_pct,avg_admitted_gre,avg_admitted_cgpa_10,research_preferred,sop_required,lor_required,data_source
+1,Engineering,UG,India,JEE Advanced,Rank < 2500 (Gen),9.5,75,,,,,No,"General,OBC,SC,ST,EWS",1,,,Yes,No,No,JoSAA 2024
+2,Engineering,UG,India,JEE Main,Rank < 25000 (Gen),8.5,70,,,,,No,"General,OBC,SC,ST,EWS",5,,,No,No,No,JoSAA 2024
+3,Engineering,PG,India,GATE,Score 650+ (IITs),8.5,65,,,,,No,"General,OBC,SC,ST,EWS",10,,,Yes,Yes,Yes,gate.iitb.ac.in 2024
+4,Engineering,PG,India,GATE,Score 500+ (NITs),7.5,60,,,,,No,"General,OBC,SC,ST,EWS",20,,,No,Yes,Yes,gate.iitb.ac.in 2024
+5,Engineering,PG,USA,GRE,320+ (Top tier),9.0,75,320,100,7.0,,No,None,10,325,9.0,Yes,Yes,Yes,upgrad.com 2025
+6,Engineering,PG,USA,GRE,310+ (Mid tier),8.0,65,310,90,6.5,,No,None,25,315,8.5,No,Yes,Yes,upgrad.com 2025
+7,Engineering,PG,USA,GRE,300+ (Low tier),7.0,60,300,80,6.0,,No,None,50,305,8.0,No,Yes,Yes,upgrad.com 2025
+8,Engineering,PG,UK,IELTS/TOEFL,,8.5,70,,92,7.0,,No,None,14,,,Yes,Yes,Yes,ucl.ac.uk 2024
+9,Engineering,PG,Canada,GRE optional,,8.0,65,310,86,6.5,,No,None,40,,,No,Yes,Yes,utoronto.ca 2024
+10,Engineering,PG,Germany,IELTS/TOEFL,,7.5,60,,90,6.5,,No,None,35,,,No,Yes,Yes,tum.de 2024
+11,Management,PG,India,CAT,99 percentile (IIM A/B/C),9.0,50,,,,,No,"General,OBC,SC,ST,EWS",1,,,No,Yes,No,iima.ac.in 2025
+12,Management,PG,India,CAT,95 percentile (IIM L/K/I),8.5,50,,,,,No,"General,OBC,SC,ST,EWS",5,,,No,Yes,No,iimcat.ac.in 2025
+13,Management,PG,India,CAT,85 percentile (Other IIMs),8.0,50,,,,,No,"General,OBC,SC,ST,EWS",15,,,No,Yes,No,iimcat.ac.in 2025
+14,Management,PG,India,GMAT,700+ (ISB),8.0,50,,,,700,Yes,None,20,,,No,Yes,Yes,isb.edu 2025
+15,Management,PG,USA,GRE/GMAT,320/700+,8.5,65,318,100,7.0,700,Yes (2yr pref),None,10,325,9.0,No,Yes,Yes,usnews.com 2024
+16,Medical,UG,India,NEET-UG,600+ (AIIMS),9.5,85,,,,,No,"General,OBC,SC,ST,EWS",0.1,,,No,No,No,natboard.edu.in 2024
+17,Medical,UG,India,NEET-UG,550+ (Top Govt),9.0,80,,,,,No,"General,OBC,SC,ST,EWS",1,,,No,No,No,natboard.edu.in 2024
+18,Medical,UG,India,NEET-UG,450+ (Private MBBS),7.5,60,,,,,No,"General,OBC,SC,ST,EWS",40,,,No,No,No,natboard.edu.in 2024
+19,Medical,PG,India,NEET-PG,400+ (Govt MD/MS),9.0,75,,,,,No,"General,OBC,SC,ST,EWS",5,,,No,No,No,natboard.edu.in 2024
+20,Science,PG,India,IIT JAM,Rank < 500,8.5,65,,,,,No,"General,OBC,SC,ST,EWS",10,,,Yes,Yes,Yes,iitjam.ac.in 2024
+21,Science,PG,USA,GRE,315+,8.5,70,315,100,7.0,,No,None,15,318,8.7,Yes,Yes,Yes,upgrad.com 2025
+22,Law,UG,India,CLAT,Rank < 100 (NLUs),9.0,75,,,,,No,"General,OBC,SC,ST,EWS",2,,,No,No,No,clat.ac.in 2024
+23,Law,UG,India,CLAT,Rank < 1000,8.0,65,,,,,No,"General,OBC,SC,ST,EWS",15,,,No,No,No,clat.ac.in 2024
+24,Architecture,UG,India,NATA + JEE Paper 2,NATA 100+ / JEE Rank,9.0,75,,,,,No,"General,OBC,SC,ST,EWS",10,,,No,Yes,No,nata.in 2024
+25,Design,UG,India,UCEED/NID-DAT,Portfolio + Written,8.5,70,,,,,No,"General,OBC,SC,ST,EWS",5,,,Yes,Yes,No,nid.edu 2024
+26,Engineering,PhD,USA,GRE,320+,9.2,75,320,100,7.0,,Yes (pub preferred),None,8,325,9.2,Yes,Yes,Yes,upgrad.com 2025
+27,Engineering,PhD,India,GATE,Score 700+,9.0,70,,,,,No,"General,OBC,SC,ST,EWS",5,,,Yes,Yes,Yes,gate.iitb.ac.in 2024
+28,Management,MBA,UK,GMAT/GRE,,8.0,60,,90,6.5,600,Yes (3yr),None,25,,,No,Yes,Yes,imperial.ac.uk 2024
+29,Medical,MBBS,UK,UCAT/BMAT,,9.0,80,,,,,,None,10,,,No,Yes,Yes,gov.uk 2024
+30,Engineering,PG,Australia,GRE optional,,8.0,65,308,79,6.5,,No,None,40,,,No,Yes,Yes,unimelb.edu.au 2024
