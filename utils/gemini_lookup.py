@@ -3,10 +3,11 @@ import json, sqlite3, re, os
 from rapidfuzz import process, fuzz
 
 # Note: API key should be set in environment or provided during initialization
-API_KEY = os.getenv('GEMINI_API_KEY', 'AIzaSyCOyqDPonU8-EMAuXIiCrBOAy9sI8DK2W0')
-genai.configure(api_key=API_KEY)
-# Using a model that is confirmed to be available in the environment
-gemini = genai.GenerativeModel('gemini-flash-latest')
+API_KEY = os.getenv('GEMINI_API_KEY', '').strip()
+gemini = None
+if API_KEY:
+    genai.configure(api_key=API_KEY)
+    gemini = genai.GenerativeModel('gemini-flash-latest')
 
 DB_PATH = 'database/admissions.db'
 MATCH_THRESHOLD = 85
@@ -67,6 +68,8 @@ return all values as null except for the name.
 '''
 
 def fetch_from_gemini(college_name: str) -> dict:
+    if gemini is None:
+        return {"error": "College enrichment unavailable", "name": college_name}
     try:
         print(f"Calling Gemini for: {college_name}")
         prompt = PROMPT_TEMPLATE.format(college=college_name)
