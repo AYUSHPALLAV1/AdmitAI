@@ -156,4 +156,6 @@ def init_db():
     print(f"Database re-initialized with enriched data at {DB_PATH}")
 
 if __name__ == "__main__":
+    if os.path.exists(DB_PATH):
+        raise SystemExit("Database already exists. Back it up and move it before rebuilding.")
     init_db()
