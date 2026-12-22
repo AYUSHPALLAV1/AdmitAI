@@ -1,11 +1,11 @@
-import google.generativeai as genai
 import json, sqlite3, re, os
-from rapidfuzz import process, fuzz
+from difflib import get_close_matches
 
 # Note: API key should be set in environment or provided during initialization
 API_KEY = os.getenv('GEMINI_API_KEY', '').strip()
 gemini = None
 if API_KEY:
+    import google.generativeai as genai
     genai.configure(api_key=API_KEY)
     gemini = genai.GenerativeModel('gemini-flash-latest')
 
@@ -27,10 +27,10 @@ def find_college_local(query: str):
     if not names: return None
     
     # Fuzzy matching
-    match_result = process.extractOne(query, names, scorer=fuzz.WRatio)
-    if match_result:
-        match, score, _ = match_result
-        if score >= MATCH_THRESHOLD:
+    matches = get_close_matches(query.casefold(), [x.casefold() for x in names], n=1, cutoff=MATCH_THRESHOLD/100)
+    if matches:
+        match = next(n for n in names if n.casefold() == matches[0])
+        if match:
             conn = sqlite3.connect(DB_PATH)
             conn.row_factory = sqlite3.Row # To get dictionary-like rows
             row = conn.execute(
