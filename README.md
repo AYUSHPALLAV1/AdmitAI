@@ -27,3 +27,16 @@ After the setup above, run `.\.venv\Scripts\python app.py`. In another terminal 
 By default predictions use the JSON ridge model regardless of the legacy selector. Check model_used in the API response. Comparison varies CGPA and holds other fields at defaults. Missing evaluation statistics return null. Only enable ADMITAI_TRUST_LOCAL_MODELS=1 with your own trusted joblib artifacts, joblib and a matching scikit-learn environment.
 
 Local college lookup works without a Gemini account. Optional enrichment uses google-generativeai and GEMINI_API_KEY and sends the requested college name to the provider. Verify results with the institution.
+
+## Generalization checks
+
+After installing the local requirements, run `python evaluate_ridge.py`. The script compares ridge to the training-set target mean. It fits scaling and model parameters on training rows only. For grouping, it uses the model inputs excluding year. Identical observed profiles cannot cross the split. This is not proof of person-level separation.
+
+| Holdout | Train | Test | Ridge MAE | Ridge RMSE | Mean baseline MAE |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Grouped predictors | 35,802 | 7,779 | 0.08759 | 0.13100 | 0.25795 |
+| 2025 profiles excluded from earlier years' training | 43,561 | 20 | 0.24035 | 0.27572 | 0.35306 |
+
+The 2025 test is too small for a stable estimate. Its much larger error warrants a larger time-based validation before any real-world use. These are errors against the supplied target column, not an assessment of whether applicants were admitted.
+
+[Reproducible evaluation run](https://github.com/AYUSHPALLAV1/AdmitAI/actions/runs/51141111657)
