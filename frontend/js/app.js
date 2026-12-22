@@ -4,8 +4,8 @@ async function fetchStats() {
     try {
         const res = await fetch(`${API}/stats`);
         const data = await res.json();
-        document.getElementById('totalPredictions').innerText = `${data.total_predictions || '3k'}+`;
-        document.getElementById('totalColleges').innerText = `${data.total_colleges_in_db || '1k'}+`;
+        document.getElementById('totalPredictions').innerText = String(data.total_predictions ?? 0);
+        document.getElementById('totalColleges').innerText = String(data.total_colleges_in_db ?? 0);
     } catch (e) {
         console.error('Stats fetch failed:', e);
     }
