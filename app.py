@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
-import joblib
+from baseline import score, PATH
 import numpy as np
 import pandas as pd
 import sqlite3
@@ -9,22 +9,11 @@ from datetime import datetime
 from utils.gemini_lookup import lookup_college
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, origins=["http://localhost:8000", "http://127.0.0.1:8000"])
 
 DB_PATH = 'database/admissions.db'
 
-# Load models
-models_dir = 'models'
-try:
-    rf_model = joblib.load(os.path.join(models_dir, 'random_forest.pkl'))
-    ridge_model = joblib.load(os.path.join(models_dir, 'ridge_model.pkl'))
-    linear_model = joblib.load(os.path.join(models_dir, 'linear_model.pkl'))
-    scaler = joblib.load(os.path.join(models_dir, 'scaler.pkl'))
-    imputer = joblib.load(os.path.join(models_dir, 'imputer.pkl'))
-    feature_names = joblib.load(os.path.join(models_dir, 'feature_names.pkl'))
-except Exception as e:
-    print(f"Error loading models: {e}")
-
+# Load legacy model files only after explicitly opting in to trusted artifacts.
 # Helper: Domain Mapping
 DOMAIN_MAP = {'Engineering': 1, 'Medical': 2, 'Management': 3, 'Science': 4, 'Law': 5, 'Architecture': 6, 'Arts': 7, 'Agriculture': 8, 'Pharmacy': 9}
 # Helper: Category Advantage Mapping
@@ -68,31 +57,31 @@ def predict():
         university_tier = univ_rating 
         
         features = [cgpa, gre, toefl, sop, lor, research, work_exp, university_tier, cat_adv, domain_enc, country_enc, year]
-        features_scaled = scaler.transform([features])
-        
-        # 2. Model Prediction
-        if model_type == 'rf':
-            model = rf_model
-        elif model_type == 'ridge':
-            model = ridge_model
+        if os.getenv("ADMITAI_TRUST_LOCAL_MODELS") == "1" and model_type in {"rf", "ridge", "linear"}:
+            import joblib
+            filenames = {"rf": "random_forest", "ridge": "ridge_model", "linear": "linear_model"}
+            scaler = joblib.load("models/scaler.pkl")
+            model = joblib.load("models/" + filenames[model_type] + ".pkl")
+            prediction = float(np.clip(model.predict(scaler.transform([features]))[0], 0, 1))
         else:
-            model = linear_model
-            
-        prediction = np.clip(model.predict(features_scaled)[0], 0, 1)
-        
+            if not PATH.exists():
+                return jsonify(error="Run python baseline.py first"), 503
+            model_type = "ridge-baseline"
+            prediction = score(features)
+
         # 3. Verdict Logic
         verdict = "Low"
         if prediction >= 0.75: verdict = "High"
         elif prediction >= 0.50: verdict = "Medium"
         
         # 4. College Info Lookup (Local + Gemini)
-        college_res = lookup_college(college_name)
+        college_res = lookup_college(college_name) if college_name else {"source": "none", "data": {}}
         
         # 5. Find matching colleges from DB
         conn = get_db_connection()
         # Find colleges in same domain and country (or globally)
         match_query = '''
-            SELECT name, country, domain, qs_rank, tuition_fee_usd, application_portal, website, image_url 
+            SELECT name, country, domain, qs_rank, tuition_fee_usd, application_portal, website, NULL AS image_url 
             FROM colleges 
             WHERE (domain = ? OR domain IS NULL)
             AND (country = ? OR country IS NULL)
@@ -131,7 +120,7 @@ def predict():
                 "Engage in more research projects" if research == 0 else "Research experience is a plus"
             ],
             'matching_colleges': matching_colleges,
-            'confidence_band': {'low': float(prediction - 0.05), 'high': float(prediction + 0.05)}
+            'confidence_band': None
         }
         return jsonify(response)
         
@@ -161,16 +150,23 @@ def get_colleges():
 
 @app.route('/api/compare', methods=['POST'])
 def compare():
-    data = request.get_json() # Array of profiles
+    from html import escape
+    data = request.get_json()
+    if not isinstance(data, list) or not 1 <= len(data) <= 20:
+        return jsonify(error="Provide 1 to 20 profiles"), 400
+    if not PATH.exists():
+        return jsonify(error="Run python baseline.py first"), 503
     results = []
-    
     for i, profile in enumerate(data):
-        # Simplified prediction for comparison
-        cgpa = float(profile.get('cgpa', 0))
-        chance = np.clip(cgpa / 10.0, 0, 1) # Dummy logic for quick comparison
+        try:
+            if not isinstance(profile, dict):
+                raise ValueError
+            chance = score([float(profile["cgpa"]), 0, 0, 3, 3, 0, 0, 3, 0, 1, 1, datetime.now().year])
+        except (ValueError, TypeError, KeyError):
+            return jsonify(error="Invalid CGPA"), 400
         verdict = "High" if chance > 0.75 else "Medium" if chance > 0.5 else "Low"
         results.append({
-            'name': profile.get('name', f'Student {i+1}'),
+            'name': escape(str(profile.get('name', f'Student {i+1}'))[:100]),
             'admission_chance': chance,
             'percentage': chance * 100,
             'verdict': verdict
@@ -229,11 +225,11 @@ def get_stats():
     return jsonify({
         'total_predictions': total_preds,
         'avg_admission_chance': float(avg_chance),
-        'model_accuracy_r2': 0.86, # From our training results
+        'model_accuracy_r2': None,
         'total_colleges_in_db': total_colleges,
-        'gemini_lookups_today': 0, # Placeholder
+        'gemini_lookups_today': None,
         'domain_breakdown': {row['domain']: row['count'] for row in domain_counts}
     })
 
 if __name__ == '__main__':
-    app.run(port=5000, debug=True)
+    app.run(port=5000, debug=False)

@@ -14,8 +14,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install numpy pandas
+          python -m pip install -r requirements-local.txt
           python init_db.py
           python baseline.py
-          python -m unittest test_offline
+          python -m unittest test_offline test_local_flow
           python -c "from baseline import score; assert 0 <= score([8,300,100,3,3,0,0,3,0,1,1,2025]) <= 1"
