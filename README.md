@@ -10,18 +10,20 @@ In PowerShell, use a new checkout and Python 3.12.
 git clone https://github.com/AYUSHPALLAV1/AdmitAI.git
 cd AdmitAI
 py -m venv .venv
-.\.venv\Scripts\python -m pip install numpy pandas
+.\.venv\Scripts\python -m pip install -r requirements-local.txt
 .\.venv\Scripts\python init_db.py
 .\.venv\Scripts\python baseline.py
-.\.venv\Scripts\python -m unittest test_offline
+.\.venv\Scripts\python -m unittest test_offline test_local_flow
 ```
 
 On macOS or Linux use python3 and .venv/bin/python. Initialization creates database/admissions.db. Skip it if the database already exists. Keep GEMINI_API_KEY unset for offline testing.
 
 The training script uses an 80/20 random row split with seed 42, fits scaling on training rows and exports numeric coefficients in models/baseline.json. A local run held out 8,716 rows with mean absolute error 0.0774 on the dataset target. This metric does not establish calibration, generalization to a future admission year or fairness.
 
-## Legacy Flask application
+## Run the API and website
 
-The offline JSON model is separate from the original joblib pipeline. The Flask app needs compatible artifacts from train_models.py, Flask, flask-cors, joblib and scikit-learn. Never load untrusted serialized models. The original prediction query expects an image_url column absent from the clean database. Comparison uses a CGPA heuristic and the displayed R² is a constant. Treat both as placeholders. Avoid using personal records.
+After the setup above, run `.\.venv\Scripts\python app.py`. In another terminal from the same directory, run `python -m http.server 8000 --bind 127.0.0.1 --directory frontend`. Visit http://127.0.0.1:8000/ and check http://127.0.0.1:5000/api/stats. Use synthetic data since predictions are saved locally. Stop both processes with Ctrl+C.
+
+By default predictions use the JSON ridge model regardless of the legacy selector. Check model_used in the API response. Comparison varies CGPA and holds other fields at defaults. Missing evaluation statistics return null. Only enable ADMITAI_TRUST_LOCAL_MODELS=1 with your own trusted joblib artifacts, joblib and a matching scikit-learn environment.
 
 Local college lookup works without a Gemini account. Optional enrichment uses google-generativeai and GEMINI_API_KEY and sends the requested college name to the provider. Verify results with the institution.
